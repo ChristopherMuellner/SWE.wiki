@@ -19,7 +19,7 @@ console.log(counter.count) // 0
 counter.count++
 ```
 
-reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht:MapSetref().value
+reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht: Map, Set, ref(), .value
 
 ```js
 import { ref } from 'vue'
@@ -32,7 +32,7 @@ message.value = 'Changed'
 
 Details dazu finden Sie im [Leitfaden - Grundlagen der Reaktivität](https://vuejs.org/guide/essentials/reactivity-fundamentals.html).reactive()ref()
 
-Der im Block der Komponente deklarierte reaktive Zustand kann direkt in der Vorlage verwendet werden. So können wir dynamischen Text basierend auf dem Wert des Objekts und der Referenz mit der Schnurrbartsyntax rendern:<script setup>countermessage
+Der im Block der Komponente deklarierte reaktive Zustand kann direkt in der Vorlage verwendet werden. So können wir dynamischen Text basierend auf dem Wert des Objekts und der Referenz mit der Schnurrbartsyntax rendern: <script setup>, counter, message
 
 
 ```template
@@ -40,9 +40,9 @@ Der im Block der Komponente deklarierte reaktive Zustand kann direkt in der Vorl
 <p>Count is: {{ counter.count }}</p>
 ```
 
-Beachten Sie, dass wir beim Zugriff auf die Referenz in Vorlagen nicht verwenden mussten: Sie wird automatisch entpackt, um eine prägnantere Verwendung zu ermöglichen..valuemessage
+Beachten Sie, dass wir beim Zugriff auf die Referenz in Vorlagen nicht verwenden mussten: Sie wird automatisch entpackt, um eine prägnantere Verwendung zu ermöglichen. .valuemessage
 
-Der Inhalt der Schnurrbärte ist nicht nur auf Identifikatoren oder Pfade beschränkt - wir können jeden gültigen JavaScript-Ausdruck verwenden:
+Der Inhalt der Mustaches ist nicht nur auf identifiers oder paths beschränkt - wir können jeden gültigen JavaScript-Ausdruck verwenden:
 
 
 ```template
