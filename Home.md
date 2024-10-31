@@ -8,7 +8,7 @@ Das Kernmerkmal von Vue ist das deklarative Rendering: Mit einer Vorlagensyntax,
 
 Der Zustand, der Aktualisierungen auslösen kann, wenn er geändert wird, gilt als reaktiv. Wir können den reaktiven Zustand mit der API von Vue deklarieren. Objekte, die aus erstellt wurden, sind [JavaScript-Proxys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy), die genau wie normale Objekte funktionieren:reactive()reactive()
 
-´´´Js
+```Js
 import { reactive } from 'vue'
 
 const counter = reactive({
@@ -16,8 +16,7 @@ const counter = reactive({
 })
 
 console.log(counter.count) // 0
-counter.count++
-´´´
+counter.count++´´´
 
 reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht:MapSetref().value
 
