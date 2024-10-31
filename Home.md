@@ -54,9 +54,10 @@ template
 Now, try to create some reactive state yourself, and use it to render dynamic text content for the header 1 in the template.
 <br><br><br><br>
 ## Attribute Bindings
+
 In Vue, mustaches are only used for text interpolation. To bind an attribute to a dynamic value, we use the v-bind directive:
 
-```template
+```
 <div v-bind:id="dynamicId"></div>
 ´´´
 A directive is a special attribute that starts with the v- prefix. They are part of Vue's template syntax. Similar to text interpolations, directive values are JavaScript expressions that have access to the component's state. The full details of v-bind and directive syntax are discussed in [Guide - Template Syntax](https://vuejs.org/guide/essentials/template-syntax.html).
