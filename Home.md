@@ -21,32 +21,32 @@ counter.count++
 
 reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht:MapSetref().value
 
-Js
+```js
 import { ref } from 'vue'
 
 const message = ref('Hello World!')
 
 console.log(message.value) // "Hello World!"
 message.value = 'Changed'
-
+```
 
 Details dazu finden Sie im [Leitfaden - Grundlagen der Reaktivität](https://vuejs.org/guide/essentials/reactivity-fundamentals.html).reactive()ref()
 
 Der im Block der Komponente deklarierte reaktive Zustand kann direkt in der Vorlage verwendet werden. So können wir dynamischen Text basierend auf dem Wert des Objekts und der Referenz mit der Schnurrbartsyntax rendern:<script setup>countermessage
 
 
-template
+```template
 <h1>{{ message }}</h1>
 <p>Count is: {{ counter.count }}</p>
-
+```
 
 Beachten Sie, dass wir beim Zugriff auf die Referenz in Vorlagen nicht verwenden mussten: Sie wird automatisch entpackt, um eine prägnantere Verwendung zu ermöglichen..valuemessage
 
 Der Inhalt der Schnurrbärte ist nicht nur auf Identifikatoren oder Pfade beschränkt - wir können jeden gültigen JavaScript-Ausdruck verwenden:
 
 
-template
+```template
 <h1>{{ message.split('').reverse().join('') }}</h1>
-
+```
 
 Versuchen Sie nun, selbst einen reaktiven Zustand zu erstellen, und verwenden Sie ihn, um dynamischen Textinhalt für die in der Vorlage zu rendern.<h1>
