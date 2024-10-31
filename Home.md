@@ -9,8 +9,7 @@ The core feature of Vue is declarative rendering: using a template syntax that e
 State that can trigger updates when changed is considered reactive. We can declare reactive state using Vue's reactive() API. Objects created from reactive() are JavaScript [Proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) that work just like normal objects:
 
 
-```
-js
+```js
 import { reactive } from 'vue'
 
 const counter = reactive({
@@ -22,8 +21,7 @@ console.log(counter.count) // 0
 counter.count++
 reactive() only works on objects (including arrays and built-in types like Map and Set). ref(), on the other hand, can take any value type and create an object that exposes the inner value under a .value property:
 
-```
-js
+```js
 import { ref } from 'vue'
 
 const message = ref('Hello World!')
@@ -38,7 +36,7 @@ Reactive state declared in the component's <script setup> block can be used dire
 
 template
 
-```
+```js
 <h1>{{ message }}</h1>
 <p>Count is: {{ counter.count }}</p>
 ```
@@ -49,7 +47,7 @@ The content inside the mustaches is not limited to just identifiers or paths - w
 
 template
 
-```
+```js
 <h1>{{ message.split('').reverse().join('') }}</h1>
 
 ```
