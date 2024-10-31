@@ -18,7 +18,6 @@ const counter = reactive({
 console.log(counter.count) // 0
 counter.count++
 ´´´
-
 reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht:MapSetref().value
 
 ´´´Js
