@@ -2,71 +2,53 @@
 
 ## Declarative Rendering
 
-What you see in the editor is a Vue Single-File Component (SFC). An SFC is a reusable self-contained block of code that encapsulates HTML, CSS and JavaScript that belong together, written inside a .vue file.
+Was Sie im Editor sehen, ist eine Vue Single-File Component (SFC). Ein SFC ist ein wiederverwendbarer, in sich geschlossener Codeblock, der HTML, CSS und JavaScript kapselt, die zusammengehören und in einer Datei geschrieben sind..vue
 
-The core feature of Vue is declarative rendering: using a template syntax that extends HTML, we can describe how the HTML should look based on JavaScript state. When the state changes, the HTML updates automatically.
+Das Kernmerkmal von Vue ist das deklarative Rendering: Mit einer Vorlagensyntax, die HTML erweitert, können wir beschreiben, wie das HTML basierend auf dem JavaScript-Status aussehen sollte. Wenn sich der Status ändert, wird der HTML-Code automatisch aktualisiert.
 
-State that can trigger updates when changed is considered reactive. We can declare reactive state using Vue's reactive() API. Objects created from reactive() are JavaScript [Proxies](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) that work just like normal objects:
+Der Zustand, der Aktualisierungen auslösen kann, wenn er geändert wird, gilt als reaktiv. Wir können den reaktiven Zustand mit der API von Vue deklarieren. Objekte, die aus erstellt wurden, sind [JavaScript-Proxys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy), die genau wie normale Objekte funktionieren:reactive()reactive()
 
-
-```js
+```Js
 import { reactive } from 'vue'
 
 const counter = reactive({
   count: 0
 })
 
-```
 console.log(counter.count) // 0
 counter.count++
-reactive() only works on objects (including arrays and built-in types like Map and Set). ref(), on the other hand, can take any value type and create an object that exposes the inner value under a .value property:
 
-```js
+´´´
+
+reactive() Funktioniert nur für Objekte (einschließlich Arrays und integrierte Typen wie und ). kann andererseits einen beliebigen Werttyp annehmen und ein Objekt erstellen, das den inneren Wert unter einer Eigenschaft verfügbar macht:MapSetref().value
+
+´´´Js
 import { ref } from 'vue'
 
 const message = ref('Hello World!')
 
 console.log(message.value) // "Hello World!"
 message.value = 'Changed'
-
-```
-Details on reactive() and ref() are discussed in [Guide - Reactivity Fundamentals](https://vuejs.org/guide/essentials/reactivity-fundamentals.html).
-
-Reactive state declared in the component's <script setup> block can be used directly in the template. This is how we can render dynamic text based on the value of the counter object and message ref, using mustaches syntax:
-
-template
-
-```html
-<h1>{{ message }}</h1>
-<p>Count is: {{ counter.count }}</p>
-```
-
-Notice how we did not need to use .value when accessing the message ref in templates: it is automatically unwrapped for more succinct usage.
-
-The content inside the mustaches is not limited to just identifiers or paths - we can use any valid JavaScript expression:
-
-template
-
-```html
-<h1>{{ message.split('').reverse().join('') }}</h1>
-
-```
-Now, try to create some reactive state yourself, and use it to render dynamic text content for the header 1 in the template.
-<br><br><br><br>
-## Attribute Bindings
-
-In Vue, mustaches are only used for text interpolation. To bind an attribute to a dynamic value, we use the v-bind directive:
-
-```
-<div v-bind:id="dynamicId"></div>
 ´´´
-A directive is a special attribute that starts with the v- prefix. They are part of Vue's template syntax. Similar to text interpolations, directive values are JavaScript expressions that have access to the component's state. The full details of v-bind and directive syntax are discussed in [Guide - Template Syntax](https://vuejs.org/guide/essentials/template-syntax.html).
 
-The part after the colon (:id) is the "argument" of the directive. Here, the element's id attribute will be synced with the dynamicId property from the component's state.
+Details dazu finden Sie im [Leitfaden - Grundlagen der Reaktivität](https://vuejs.org/guide/essentials/reactivity-fundamentals.html).reactive()ref()
 
-Because v-bind is used so frequently, it has a dedicated shorthand syntax:
+Der im Block der Komponente deklarierte reaktive Zustand kann direkt in der Vorlage verwendet werden. So können wir dynamischen Text basierend auf dem Wert des Objekts und der Referenz mit der Schnurrbartsyntax rendern:<script setup>countermessage
+
 
 ´´´template
-<div :id="dynamicId"></div>
+<h1>{{ message }}</h1>
+<p>Count is: {{ counter.count }}</p>
 ´´´
-Now, try to add a dynamic class binding to the header 1, using the titleClass ref as its value. If it's bound correctly, the text should turn red.
+
+Beachten Sie, dass wir beim Zugriff auf die Referenz in Vorlagen nicht verwenden mussten: Sie wird automatisch entpackt, um eine prägnantere Verwendung zu ermöglichen..valuemessage
+
+Der Inhalt der Schnurrbärte ist nicht nur auf Identifikatoren oder Pfade beschränkt - wir können jeden gültigen JavaScript-Ausdruck verwenden:
+
+
+´´´template
+<h1>{{ message.split('').reverse().join('') }}</h1>
+
+´´´
+
+Versuchen Sie nun, selbst einen reaktiven Zustand zu erstellen, und verwenden Sie ihn, um dynamischen Textinhalt für die in der Vorlage zu rendern.<h1>
