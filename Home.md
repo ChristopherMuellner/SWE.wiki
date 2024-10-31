@@ -36,7 +36,7 @@ Reactive state declared in the component's <script setup> block can be used dire
 
 template
 
-```js
+```html
 <h1>{{ message }}</h1>
 <p>Count is: {{ counter.count }}</p>
 ```
@@ -47,7 +47,7 @@ The content inside the mustaches is not limited to just identifiers or paths - w
 
 template
 
-```js
+```html
 <h1>{{ message.split('').reverse().join('') }}</h1>
 
 ```
