@@ -1,4 +1,4 @@
-## Vererbung (Inheritance)
+# Vererbung (Inheritance)
 
 Klassen können von anderen Klassen abgeleitet werden und erben damit alle Eigenschaften und Methoden (protected, public) der Oberklasse.
 
