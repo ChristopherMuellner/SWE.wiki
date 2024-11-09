@@ -13,9 +13,6 @@ Man braucht max n Speicherzugriffe. Wenn der START Pointer verloren geht ist die
 
 ### Einfügen am Ende der Liste
 
-
-
-
 ```c
 while (h->next != NULL)
 {
@@ -24,4 +21,34 @@ while (h->next != NULL)
 
 h->next = p;
 p->next = NULL;
+```
+
+
+### Löschen eines Elements
+
+```c
+h->next = p->next;
+free(p);
+```
+
+### Einfügen am Listenanfang
+
+```c
+typedef struct Node {
+    int data;
+    struct Node* next;
+} Node;
+
+int main() {
+    Node* head = NULL; // Initialisierung der leeren Liste
+
+    // Knoten für 10 erstellen und am Anfang einfügen
+    Node* newNode1 = (Node*)malloc(sizeof(Node));
+    if (newNode1 == NULL) {
+        printf("Speicher konnte nicht zugewiesen werden.\n");
+        return 1;
+    }
+    newNode1->data = 10;
+    newNode1->next = head; // Neuer Knoten zeigt auf den aktuellen Kopf
+    head = newNode1;       // Neuer Knoten wird das Kopf-Element
 ```
