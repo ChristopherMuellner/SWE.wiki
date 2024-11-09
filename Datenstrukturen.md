@@ -34,12 +34,14 @@ free(p);
 ### Einfügen am Listenanfang
 
 ```c
-typedef struct Node {
+typedef struct Node 
+{
     int data;
     struct Node* next;
 } Node;
 
-int main() {
+int main() 
+{
     Node* head = NULL; // Initialisierung der leeren Liste
 
     // Knoten für 10 erstellen und am Anfang einfügen
@@ -51,4 +53,5 @@ int main() {
     newNode1->data = 10;
     newNode1->next = head; // Neuer Knoten zeigt auf den aktuellen Kopf
     head = newNode1;       // Neuer Knoten wird das Kopf-Element
+}
 ```
