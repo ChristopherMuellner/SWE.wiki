@@ -176,4 +176,4 @@ int strcmp(const char *str1, const char *str2);<br>
 Rückgabewerte von strcmp:<br>
 < 0: Wenn str1 lexikografisch vor str2 liegt (z. B. "Audi" < "BMW").<br>
 = 0: Wenn str1 und str2 gleich sind.<br>
-> 0: Wenn str1 lexikografisch nach str2 liegt (z. B. "BMW" > "Audi").<br>
+>> 0: Wenn str1 lexikografisch nach str2 liegt (z. B. "BMW" > "Audi").<br>
