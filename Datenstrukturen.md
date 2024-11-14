@@ -13,7 +13,20 @@ Man braucht max n Speicherzugriffe. Wenn der START Pointer verloren geht ist die
 
 ### Einfügen am Ende der Liste
 
+Du gehst bis ans Ende der Liste mit der Schleife. Lässt den next Pointer des neuen Elements auf NULL zeigen weil es das letzte Element wird.
+Der next Pointer des letzten Elements indem du dich mit h am ende der schleife befindest lässt du auf das neue Element zeigen.
+
+Die If überprüft ob die liste leer ist und wir diesen Case auch handeln. 
+
 ```c
+
+if (start == NULL)
+{
+  start = p;
+}
+
+h = start;
+
 while (h->next != NULL)
 {
   h = h->next;
@@ -25,6 +38,9 @@ p->next = NULL;
 
 
 ### Löschen eines Elements
+
+Der h Pointer (Hilfs-Pointer) muss auf das Element hinter dem das gelöscht werden soll zeigen, damit keine Lücke in der Liste entsteht.
+wenn du das Element "ausgeschlossen" hast also das vorherige Element auf das nächste Zeigt kannst du das Element indem du dich befindest mit free einfach löschen.
 
 ```c
 h->next = p->next;
