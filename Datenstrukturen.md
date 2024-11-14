@@ -72,8 +72,8 @@ int main()
 }
 ```
 
-### Bsp Code:
-```
+### Bsp Code mit Einfügen nach Marke sortiert:
+```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
