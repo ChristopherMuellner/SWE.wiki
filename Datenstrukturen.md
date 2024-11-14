@@ -71,3 +71,103 @@ int main()
     head = newNode1;       // Neuer Knoten wird das Kopf-Element
 }
 ```
+
+### Bsp Code:
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+// Definition eines Knotens für die verkettete Liste
+typedef struct Node {
+    char marke[50];
+    char modell[50];
+    int baujahr;
+    struct Node* next;
+} Node;
+
+// Funktionsprototypen
+Node* erstelleNode(const char* marke, const char* modell, int baujahr);
+void einfuegenSortiert(Node** head, const char* marke, const char* modell, int baujahr);
+void druckeListe(Node* head);
+void freigebenListe(Node* head);
+
+int main() {
+    Node* head = NULL;
+
+    // Daten in die Liste einfügen (sortiert nach Marke)
+    einfuegenSortiert(&head, "BMW", "X5", 2018);
+    einfuegenSortiert(&head, "Audi", "A4", 2020);
+    einfuegenSortiert(&head, "Volkswagen", "Golf", 2019);
+    einfuegenSortiert(&head, "Mercedes", "C-Class", 2021);
+    einfuegenSortiert(&head, "Audi", "Q7", 2017);
+
+    // Liste ausgeben
+    printf("Einfach verkettete Liste sortiert nach Marke:\n");
+    druckeListe(head);
+
+    // Speicher freigeben
+    freigebenListe(head);
+
+    return 0;
+}
+
+// Funktion zur Erstellung eines neuen Knotens
+Node* erstelleNode(const char* marke, const char* modell, int baujahr) {
+    Node* neuerNode = (Node*)malloc(sizeof(Node));
+    if (neuerNode == NULL) {
+        printf("Speicher konnte nicht zugewiesen werden.\n");
+        exit(1);
+    }
+    strcpy(neuerNode->marke, marke);
+    strcpy(neuerNode->modell, modell);
+    neuerNode->baujahr = baujahr;
+    neuerNode->next = NULL;
+    return neuerNode;
+}
+
+// Funktion zum Einfügen eines neuen Knotens in die sortierte Liste
+void einfuegenSortiert(Node** head, const char* marke, const char* modell, int baujahr) {
+    Node* neuerNode = erstelleNode(marke, modell, baujahr);
+
+    // Wenn die Liste leer ist oder der neue Knoten an den Anfang gehört
+    if (*head == NULL || strcmp(marke, (*head)->marke) < 0) {
+        neuerNode->next = *head;
+        *head = neuerNode;
+        return;
+    }
+
+    // Position finden, wo der neue Knoten eingefügt werden soll
+    Node* current = *head;
+    while (current->next != NULL && strcmp(current->next->marke, marke) <= 0) {
+        current = current->next;
+    }
+
+    // Neuen Knoten einfügen
+    neuerNode->next = current->next;
+    current->next = neuerNode;
+}
+
+// Funktion, um die verkettete Liste auszugeben
+void druckeListe(Node* head) {
+    Node* current = head;
+    while (current != NULL) {
+        printf("Marke: %s, Modell: %s, Baujahr: %d\n",
+               current->marke, current->modell, current->baujahr);
+        current = current->next;
+    }
+}
+
+// Funktion, um die verkettete Liste freizugeben
+void freigebenListe(Node* head) {
+    Node* current = head;
+    while (current != NULL) {
+        Node* temp = current;
+        current = current->next;
+        free(temp);
+    }
+}
+```
+
+
+Doppelte Pointer nur dort verwenden wo die Liste verändert werden soll ansonsten ist es sinnlos und verursacht nur Fehlerquellen!
