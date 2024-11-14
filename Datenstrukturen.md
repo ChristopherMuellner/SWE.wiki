@@ -170,10 +170,10 @@ void freigebenListe(Node* head) {
 ```
 #### Erklärung von einzelnen WICHTIGEN Dingen im Programm:
 
-Doppelte Pointer nur dort verwenden wo die Liste verändert werden soll ansonsten ist es sinnlos und verursacht nur Fehlerquellen!
+Doppelte Pointer nur dort verwenden wo die Liste verändert werden soll ansonsten ist es sinnlos und verursacht nur Fehlerquellen!<br>
 
-int strcmp(const char *str1, const char *str2);
-Rückgabewerte von strcmp:
-< 0: Wenn str1 lexikografisch vor str2 liegt (z. B. "Audi" < "BMW").
-= 0: Wenn str1 und str2 gleich sind.
-> 0: Wenn str1 lexikografisch nach str2 liegt (z. B. "BMW" > "Audi").
+int strcmp(const char *str1, const char *str2);<br>
+Rückgabewerte von strcmp:<br>
+< 0: Wenn str1 lexikografisch vor str2 liegt (z. B. "Audi" < "BMW").<br>
+= 0: Wenn str1 und str2 gleich sind.<br>
+> 0: Wenn str1 lexikografisch nach str2 liegt (z. B. "BMW" > "Audi").<br>
