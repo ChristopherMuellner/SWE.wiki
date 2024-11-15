@@ -3,4 +3,6 @@ alt + Shift & select lines with mouse = Mehrfachauswahl<br>
 Strg + Shift + F = Suche überall wo du willst nach Text<br>
 Strg + F         = Suche im aktuellen File<br>
 Strg + Shift + R = Wörter usw replacen<br>
-Shift pos1       = Anfang der Zeile springen<br>
+Shift + pos1       = Anfang der Zeile springen<br>
+
+Shift + ende = eine ganze Zeile markieren (Ende Taste ist bei den zahlen rechts die 1) 
