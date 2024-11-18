@@ -177,3 +177,8 @@ Rückgabewerte von strcmp:<br>
 `<`: Wenn str1 lexikografisch vor str2 liegt (z. B. "Audi" < "BMW").<br>
 `=`: Wenn str1 und str2 gleich sind.<br>
 `>`: Wenn str1 lexikografisch nach str2 liegt (z. B. "BMW" > "Audi").<br>
+
+
+0: Die Strings sind gleich.
+Negativer Wert (z. B. -1): string1 kommt vor string2.
+Positiver Wert (z. B. 1): string1 kommt nach string2.
