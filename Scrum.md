@@ -25,5 +25,3 @@
 - **Transparenz:** Regelmäßige Meetings und klare Artefakte fördern Offenheit und Nachvollziehbarkeit.
 - **Kollaboration:** Stärkt die Teamarbeit und den Austausch zwischen allen Beteiligten.
 - **Kundenzufriedenheit:** Durch kontinuierliche Lieferung funktionaler Produktteile kann frühzeitig Feedback eingeholt werden.
-
-Scrum eignet sich besonders für Projekte, bei denen die Anforderungen nicht vollständig zu Beginn feststehen und sich im Laufe der Zeit ändern können.
