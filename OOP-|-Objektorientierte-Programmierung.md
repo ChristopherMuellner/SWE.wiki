@@ -78,3 +78,34 @@ class F1RaceCar : public RaceCar //F1RaceCar erbt von Rennwagen ab
     }
 };
 ```
+
+```
+c++
+//Rennwagen.cpp/main.cpp
+
+int main()
+{
+    DTMRaceCar *audi = new DTMRaceCar; //dyn. Instanzierung
+    DTMRaceCar bmw;
+    F1RaceCar redbull;
+    F1RaceCar mercedes;
+
+    (*audi).accelerate(250); //Warum Klammern? Operatoren Hierachi Punkt wird sonst als erstes ausgeführt.
+                             //Auf Speicheradresse Methode aufrufen geht nicht -> Fehlermeldung, zuerst derefêrenzieren
+    cout << "Audi auf " << (*audi).getSpeed() << "kmh beschleunigt" << endl;
+
+    audi->brake();
+    audi->brake();
+
+    redbull.accelerate(200);
+
+    redbull.brake();
+    redbull.brake();
+
+    cout << "redbull auf " << redbull.getSpeed() << "kmh abgebremst" << endl;
+
+    delete audi;
+
+    return 0;
+}
+```
