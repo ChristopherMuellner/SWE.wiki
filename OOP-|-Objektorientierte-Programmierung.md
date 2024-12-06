@@ -79,8 +79,7 @@ class F1RaceCar : public RaceCar //F1RaceCar erbt von Rennwagen ab
 };
 ```
 
-´´´
-c++
+´´´c++
 //Rennwagen.cpp/main.cpp
 
 int main()
