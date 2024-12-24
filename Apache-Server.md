@@ -32,3 +32,9 @@ Wenn alles In Ordnung ist, kommt eine Rückmeldung mit `Syntax: OK`
 ```
 sudo nano /etc/apache2/sites-enabled/000-default.conf
 ```
+
+### Logs abrufen
+
+```
+sudo tail -f /var/log/apache2/error.log
+```
