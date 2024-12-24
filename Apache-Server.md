@@ -25,7 +25,7 @@ sudo systemctl restart apache2
 ```
 sudo apachectl configtest
 ```
-Wenn alles In Ordnung kommt eine Rückmeldung mit `Syntax: OK`
+Wenn alles In Ordnung ist, kommt eine Rückmeldung mit `Syntax: OK`
 
 ### Config Datei öffnen
 
