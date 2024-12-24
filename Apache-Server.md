@@ -1,4 +1,4 @@
-## How to install Apache: (Ubuntu)
+# Apache
 
 ### Installieren:
 
@@ -12,4 +12,24 @@ sudo apt install apache2 -y
 ```bash
 sudo systemctl start apache2
 sudo systemctl enable apache2
+```
+
+### neustarten:
+
+```
+sudo systemctl restart apache2
+```
+
+### Config Datei des Apache Server prüfen
+
+```
+sudo apachectl configtest
+```
+Wenn alles In Ordnung kommt eine Rückmeldung mit `Syntax: OK`
+```
+
+### Config Datei öffnen
+
+```
+sudo nano /etc/apache2/sites-enabled/000-default.conf
 ```
