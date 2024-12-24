@@ -1,11 +1,13 @@
-##How to install Apache: (Ubuntu)
+## How to install Apache: (Ubuntu)
+
+### Installieren:
 
 ```bash
 sudo apt update
 sudo apt install apache2 -y
 ```
 
-starten und aktivieren:
+### starten und aktivieren:
 
 ```bash
 sudo systemctl start apache2
