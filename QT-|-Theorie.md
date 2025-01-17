@@ -2,9 +2,7 @@ Qt ist ein Anwendungsframework und GUI-Toolkit zur plattformübergreifenden Entw
 
 **Plattformen:** Windows, macOS, X11(Unix-Derivate) z.B. KDE linux Distributen, iOs und Android
 
-**Lizensierung:** GNU General Public License (GPL) <br>
-                  GNU Lesser  Public License (LGPL) <br>
-                  kommerzielle Lizenzen 
+**Lizensierung:** GNU General Public License (GPL), GNU Lesser  Public License (LGPL), kommerzielle Lizenzen 
 
 ### Framework:
 
