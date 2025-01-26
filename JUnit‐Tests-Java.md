@@ -23,6 +23,29 @@ Annotation | Beschreibung
 @Tag | Markiert Tests mit Tags, um sie selektiv auszuführen (z. B. @Tag("slow")).
 @Nested | Ermöglicht verschachtelte Testklassen (für bessere Organisation).
 
+<html>
+<body>
+<!--StartFragment--><h3><strong>JUnit-Assertions</strong></h3>
+Methode | Beschreibung
+-- | --
+assertEquals(expected, actual) | Prüft, ob zwei Werte gleich sind.
+assertNotEquals(unexpected, actual) | Prüft, ob zwei Werte ungleich sind.
+assertTrue(condition) | Prüft, ob eine Bedingung wahr ist.
+assertFalse(condition) | Prüft, ob eine Bedingung falsch ist.
+assertNull(object) | Prüft, ob ein Objekt null ist.
+assertNotNull(object) | Prüft, ob ein Objekt nicht null ist.
+assertArrayEquals(expectedArray, actualArray) | Prüft, ob zwei Arrays inhaltlich identisch sind.
+assertIterableEquals(expected, actual) | Vergleicht zwei Iterable-Objekte (z. B. Listen).
+assertLinesMatch(expectedLines, actualLines) | Prüft, ob zwei Listen von Strings übereinstimmen (z. B. Zeilen einer Datei).
+assertThrows(Exception.class, () -> {...}) | Prüft, ob eine Exception vom angegebenen Typ geworfen wird.
+assertDoesNotThrow(() -> {...}) | Prüft, ob kein Fehler/keine Exception geworfen wird.
+assertTimeout(Duration, () -> {...}) | Prüft, ob ein Test innerhalb eines Zeitlimits bleibt.
+assertTimeoutPreemptively(Duration, () -> {...}) | Wie assertTimeout, bricht den Test aber bei Überschreitung des Limits sofort ab.
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 <hr>
 <p>Das ist jetzt Markdown-freundlich und leicht in jede Datei oder Dokumentation einzufügen! 🚀</p></body></html><!--EndFragment-->
