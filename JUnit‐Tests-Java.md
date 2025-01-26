@@ -96,23 +96,79 @@ public class TaskTest {
 3. **Dokumentation**:
    - Testfiles dienen als lebendige Dokumentation, wie der Code verwendet werden soll.
 
----
 
-### **Wann brauchst du KEIN Testfile?**
-1. **Sehr einfache Code-Schnipsel**:
-   - Für einfache Einweg-Skripte oder trivialen Code lohnt sich der Aufwand nicht.
-2. **Prototyping/Experimentieren**:
-   - Während des schnellen Experimentierens ist Testen oft überflüssig, da der Code nicht langfristig verwendet wird.
-3. **Manuelle Tests reichen aus**:
-   - Wenn der Code nur einmal verwendet wird oder sich leicht manuell testen lässt.
 
----
 
-### **Zusammenfassung**
-Testfiles sind sinnvoll, sobald du:
-- Den Code wartbar halten möchtest.
-- Fehler frühzeitig erkennen willst.
-- Komplexe Logik überprüfst.
-- Langfristig mit dem Code arbeiten wirst.
 
-Für Projekte jeder Größe sind sie ein unverzichtbarer Bestandteil der Softwareentwicklung!
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Hier ist eine <strong>Tabelle mit allen wichtigen JUnit-Annotations und Assertions</strong>, die du beim Schreiben und Ausführen von Tests brauchst:</p>
+<hr>
+<h3><strong>Annotations (JUnit 5)</strong></h3>
+
+Annotation | Beschreibung
+-- | --
+@Test | Markiert eine Methode als Testmethode.
+@BeforeEach | Führt die markierte Methode vor jedem Test aus (z. B. für Initialisierungen).
+@AfterEach | Führt die markierte Methode nach jedem Test aus (z. B. für Aufräumarbeiten).
+@BeforeAll | Führt die markierte Methode einmal vor allen Tests aus (z. B. Datenbankverbindung herstellen).
+@AfterAll | Führt die markierte Methode einmal nach allen Tests aus (z. B. Datenbankverbindung schließen).
+@Disabled | Deaktiviert einen Test, der aktuell nicht ausgeführt werden soll.
+@DisplayName | Gibt dem Test einen benutzerdefinierten Namen für bessere Lesbarkeit im Test-Report.
+@RepeatedTest(n) | Führt einen Test n-mal aus (z. B. für wiederholte Tests).
+@ParameterizedTest | Markiert eine Methode als parametrisierten Test (Testdaten werden dynamisch übergeben).
+@CsvSource | Liefert Daten für einen parametrisierten Test.
+@CsvFileSource | Lädt Testdaten aus einer CSV-Datei für einen parametrisierten Test.
+@ValueSource | Liefert eine einfache Liste von Testwerten für einen parametrisierten Test.
+@TestInstance | Ändert den Lebenszyklus der Testklasse (pro Klasse oder pro Methode).
+@Timeout | Erzwingt eine maximale Laufzeit für den Test.
+@Tag | Markiert Tests mit Tags, um sie selektiv auszuführen (z. B. @Tag("slow")).
+@Nested | Ermöglicht verschachtelte Testklassen (für bessere Organisation).
+
+
+<hr>
+<h3><strong>Beispiele für Annotations und Assertions</strong></h3>
+<h4><strong>Test mit <code inline="">@BeforeEach</code> und <code inline="">@AfterEach</code></strong></h4>
+<pre><code class="language-java">import org.junit.jupiter.api.*;
+
+public class ExampleTest {
+
+    @BeforeEach
+    public void setUp() {
+        System.out.println("Vor jedem Test...");
+    }
+
+    @Test
+    public void testAddition() {
+        int result = 2 + 3;
+        Assertions.assertEquals(5, result);
+    }
+
+    @AfterEach
+    public void tearDown() {
+        System.out.println("Nach jedem Test...");
+    }
+}
+</code></pre>
+<h4><strong>Parameterized Test mit <code inline="">@CsvSource</code></strong></h4>
+<pre><code class="language-java">import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
+
+public class CalculatorTest {
+
+    @ParameterizedTest
+    @CsvSource({
+        "2, 3, 5",
+        "10, 5, 15",
+        "7, 8, 15"
+    })
+    public void testAddition(int a, int b, int expected) {
+        int result = a + b;
+        Assertions.assertEquals(expected, result);
+    }
+}
+</code></pre>
+<hr>
+<p>Falls du ein bestimmtes Beispiel brauchst, lass es mich wissen! 😊</p></body></html><!--EndFragment-->
+</body>
+</html>
