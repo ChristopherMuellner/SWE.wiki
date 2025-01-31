@@ -1,5 +1,3 @@
-## Signal Slot Konzept
-
 "Signals" und "slots" werden für die Kommunikation zwischen Objekten verwendet.<br>
 Ein Objekt sendet ein Signal, das führt zum Aufruf einer Methode eines anderen Objekts,
 wenn diese Methode als Empfänger (Slot) registiert ist.<br>
