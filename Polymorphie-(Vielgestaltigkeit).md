@@ -1,1 +1,1 @@
-Objekte verschiedener Klassen reagieren auf den gleichen Methodenaufruf unterschiedlich. Erst zur Laufzeit eines Programmes wird die zum jeweiligen Objekt passende Methode ermittelt
+Objekte verschiedener Klassen reagieren auf den gleichen Methodenaufruf unterschiedlich. Erst zur Laufzeit eines Programmes wird die zum jeweiligen Objekt passende Methode ermittelt (late binding)
