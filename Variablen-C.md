@@ -22,7 +22,9 @@ int zahl;
 Variablen besitzen ihren Speicherplatz vom Start des Hauptprogramms an, und behalten ihn bis zum
 Ende des Programms. Beim rekursiven Aufruf eines Unterprogramms wird daher der Speicher nur 1
 mal reserviert.
+
 static  int zahl;
+
 In C++ erfolgt der Zugriff auf eine statische Eigenschaft über den Klassennamen.  
 Klasse :: zahl
  
