@@ -33,7 +33,15 @@ Klasse :: zahl
 Variablen erhalten den Speicherplatz vom Programmierer mit dem Operator NEW (in C mit den
 Funktionen malloc/calloc) zugewiesen. Der Speicherplatz muss wieder vom Programmierer mit dem
 Operator DELETE (in C mit der Funktion free) freigegeben werden.
+
+
 Rennwagen *rennw;
+
+
 rennw = new Rennwagen();
+
+
 rennw->beschleunigen(100);
+
+
 delete(rennw);
