@@ -5,7 +5,7 @@ Nachteil:
 - Es wird ein neues Objekt erstellt
   das am Ende wieder zerstört wird.
 
-
+<br>
 
 
 ### 2. Wetübergabe als Zeiger(call by reference/pointer)
@@ -13,11 +13,11 @@ Nachteil:
 Vorteil:
 - kein neues Objekt
 
-
 Nachteil:
 - versehentliches Ändern möglich
 
 
+<br>
 
 
 ### 3. Wertüergabe als Referenz mit const
