@@ -96,6 +96,9 @@ public:
         y = py;
     }
 };
+```
+
+```c++
 
 ostream& operator<<(ostream& s, const punkt& p) {
     return s << "(" << p.x << "," << p.y << ")";
