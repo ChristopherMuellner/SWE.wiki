@@ -117,7 +117,7 @@ int main() {
         cout << "push " << pkt << endl;
     }
 
-    while (!pstack.empty()) {
+    while (!pstack.isEmpty()) {
         pkt = pstack.top();
         pstack.pop();
         cout << "pop: " << pkt << endl;
