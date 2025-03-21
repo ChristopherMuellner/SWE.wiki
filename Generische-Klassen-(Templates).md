@@ -46,4 +46,29 @@ T stack<T>::pop()  // Element vom Stack holen
     }
     return stck[top];
 }
+
+
+template <class T> bool stack<T>::push(T elm)
+{
+    bool ok = false;  // Element am Stack ablegen
+ 
+    if (top < 10)
+    {
+        stck[top] = elm;
+        top++;
+        ok = true;
+    }
+
+    return ok;
+}
+
+
+template <class T> T stack<T>::pop()  // Element vom Stack holen
+{
+    if (top > 0)
+    {
+        top--;
+    }
+    return stck[top];
+}
 ```
