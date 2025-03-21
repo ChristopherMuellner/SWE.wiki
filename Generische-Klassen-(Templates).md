@@ -125,3 +125,7 @@ int main() {
 }
 
 ```
+
+### Friend Keyword
+
+Das friend-Keyword in diesem Kontext erlaubt der freien Funktion operator<<, auf die privaten Mitglieder der Klasse punkt zuzugreifen.
