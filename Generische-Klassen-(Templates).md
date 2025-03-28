@@ -134,7 +134,7 @@ int main() {
         cout << "push " << i << endl;
     }
 
-    while (!intStack.empty())
+    while (!intStack.isEmpty())
     {
         int number = intStack.pop();
         cout << "pop: " << number << endl;
