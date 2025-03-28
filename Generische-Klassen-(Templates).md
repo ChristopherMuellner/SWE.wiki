@@ -124,6 +124,23 @@ int main() {
     }
 
     cout << endl;
+
+    int i;
+    
+    stack<int> intStack;
+
+    for (i = 1; i <= 5; i++) {
+        intStack.push(i);
+        cout << "push " << i << endl;
+    }
+
+    while (!intStack.empty())
+    {
+        int number = intStack.pop();
+        cout << "pop: " << number << endl;
+    }
+
+    cout << endl;
     return 0;
 }
 
