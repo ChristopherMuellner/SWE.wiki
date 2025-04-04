@@ -81,3 +81,23 @@ int main()
  } 
 
 ```
+
+### Ausgaben:
+
+
+99  //erste Schleife 
+77 
+123 
+123 
+123 
+123 
+123 
+99 
+ 
+
+77  //zweite Schleife 
+123 
+123 
+123 
+123 
+123 
