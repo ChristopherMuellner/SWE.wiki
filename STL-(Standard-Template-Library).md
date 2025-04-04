@@ -17,3 +17,69 @@ unterscheidet zwischen sequentiellen und assoziativen Containern.
 
 Konzept: Container (z.B. Liste) stellen Iteratoren (abstrakte Zeiger) zu Verfügung und die Algorithmen
 (z.B. suchen) benutzen diese
+
+
+```c++
+
+#include <iostrem> 
+#include <list> 
+using namespace std; 
+  
+class test 
+ { 
+ private:  
+    int wert; 
+ public: 
+     test() 
+     { 
+         wert = 0; 
+     } 
+     test(int wert1) 
+     { 
+         wert = wert1; 
+     } 
+     int getWert() 
+     { 
+         return wert; 
+     } 
+     void setWert(int wert) 
+     { 
+         this->wert = wert; 
+     } 
+ }; 
+ 
+int main() 
+ { 
+     list <test> liste(5); 
+     list <test>::iterator iter; 
+     test t1(77); 
+     test t2(99); 
+      
+    for (iter = liste.begin(); iter != liste.end(); iter++) 
+     { 
+         iter->setWert(123); 
+     } 
+      
+    liste.push_front(t1); 
+     liste.push_back(t2); 
+     liste.insert(liste.begin(),t2); 
+      
+    for(iter = liste.begin(); iter != liste.endl(); iter++) 
+     { 
+         cout << iter->getWert() << endl; 
+     } 
+     cout << endl; 
+      
+    liste.erase(liste.begin());ä 
+      
+70 
+ 
+    for(iter = liste.begin(); iter != liste.end(); iter++) 
+     { 
+         cout << iter->getWert() << endl; 
+     } 
+      
+    return 0; 
+ } 
+
+```
