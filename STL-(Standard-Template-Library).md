@@ -87,21 +87,15 @@ int main()
 
 99  //erste Schleife 
 
-
 77
-
  
 123
-
  
 123
-
  
 123
-
  
 123
-
  
 123
 
