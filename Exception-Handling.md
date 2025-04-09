@@ -23,7 +23,7 @@ int main()
 { 
     try 
     { 
-        int* myarray = new int[1000]; 
+        int* myArray = new int[1000]; 
     } 
     
     catch(exception& e) 
