@@ -8,6 +8,11 @@ einer zentralisierten Stelle abgefangen und behandelt werden können.
 `throw:`  mit throw wird innerhalb einer Funktion eine Exceptiones ausgelöst, auf die ein passender 
 Exception-Handler reagiert.
 
+
+
+
+Ein typisches Beispiel für die Verwendung von Exceptiones ist die Speicherreservierung: 
+
 ```c++
 //bad_alloc standard exception 
 #include <iostream> 
