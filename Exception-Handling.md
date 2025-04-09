@@ -18,6 +18,7 @@ Ein typisches Beispiel für die Verwendung von Exceptiones ist die Speicherreser
 #include <exception> 
 
 using namespace std; 
+
 int main() 
 { 
     try 
