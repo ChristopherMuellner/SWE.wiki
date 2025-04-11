@@ -1,0 +1,31 @@
+## Tim Berners-Lee im Jahr 1990
+
+### Grundlegende Technologien
+
+- **HTTP**  
+  *Hyper-Text Transfer Protocol*  
+  Spezifikation für die Kommunikation zwischen Web-Server und Web-Client
+
+- **URI**  
+  *Uniform Resource Identifier*  
+  Spezifikation der Adressierung beliebiger Dateien und der Datenquelle
+
+- **HTML**  
+  *Hypertext Markup Language*  
+  Spezifikation einer Auszeichnungssprache für Webdokumente  
+  Beschreibt die logischen Zusammenhänge eines textorientierten Dokuments (Überschriften, Absätze, Listen…).  
+  Die enthaltenen Elemente sind hierarchisch gegliedert.
+
+### Client Software (Browser)
+
+- Chrome  
+- Firefox  
+- Edge  
+- Opera  
+- …
+
+### Server Software
+
+- HTML  
+- Apache  
+- MS – IIS *(Internet Information Server)*
