@@ -7,6 +7,11 @@ HTML (**HyperText Markup Language**) ist die Sprache, mit der Webseiten struktur
 
 ---
 
+## Empty Tags
+Empty Tags haben keinen ending tag
+
+---
+
 ## **Grundstruktur einer HTML-Seite**
 Jede HTML-Seite beginnt mit einem bestimmten Grundgerüst. Hier ist das einfachste Beispiel:
 
