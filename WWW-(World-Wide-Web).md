@@ -29,3 +29,12 @@
 - HTML  
 - Apache  
 - MS – IIS *(Internet Information Server)*
+
+
+### HTML
+
+
+Beschreibt die logischen Zusammenhänge eines textorientierten Dokuments (Überschriften, Absätze, 
+Listen…). Die enthaltenen Elemente sind hierarchisch gegliedert. 
+
+![image](https://github.com/user-attachments/assets/75a0767e-49aa-47de-8163-4f5fa047ad90)
