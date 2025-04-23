@@ -38,3 +38,14 @@ Beschreibt die logischen Zusammenhänge eines textorientierten Dokuments (Übers
 Listen…). Die enthaltenen Elemente sind hierarchisch gegliedert. 
 
 ![image](https://github.com/user-attachments/assets/75a0767e-49aa-47de-8163-4f5fa047ad90)
+
+```html
+<html> 
+	<head> 
+		<title> Titel der Seite </title> 
+	</head> 
+	<body> 
+		<p> Dieser Text wird angezeigt </p> 
+	</body> 
+</html> 
+``` 
